@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_eletronicos"
+            android:icon="@drawable/ic_eletronicos"
+            android:title="Eletrônicos"/>
+
+        <item
+            android:id="@+id/nav_moda"
+            android:icon="@drawable/ic_moda"
+            android:title="Moda"/>
+
+        <item
+            android:id="@+id/nav_brinquedos"
+            android:icon="@drawable/ic_brinquedos"
+            android:title="Brinquedos"/>
+
+        <item
+            android:id="@+id/nav_esportes"
+            android:icon="@drawable/ic_esportes"
+            android:title="Esportes"/>
+
+        <item
+            android:id="@+id/nav_livros"
+            android:icon="@drawable/ic_livros"
+            android:title="Livros"/>
+
+        <item
+            android:id="@+id/nav_beleza"
+            android:icon="@drawable/ic_beleza"
+            android:title="Beleza"/>
+
+    </group>
+
+</menu>
