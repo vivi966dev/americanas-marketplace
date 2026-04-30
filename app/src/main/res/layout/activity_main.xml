@@ -42,6 +42,8 @@
                 android:layout_height="wrap_content"
                 android:background="@android:color/transparent"
                 app:labelVisibilityMode="labeled"
+                app:itemIconTint="@color/white"
+                app:itemTextColor="@color/white"
                 app:menu="@menu/bottom_menu" />
 
         </com.google.android.material.bottomappbar.BottomAppBar>

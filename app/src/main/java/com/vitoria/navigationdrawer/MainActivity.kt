@@ -73,9 +73,9 @@ class MainActivity : AppCompatActivity(), NavigationView.OnNavigationItemSelecte
             R.id.nav_eletronicos -> openFragment(EletronicsFragment())
             R.id.nav_moda -> openFragment(FashionFragment())
             R.id.nav_brinquedos -> openFragment(PrimeFragment())
-            R.id.nav_esportes -> Toast.makeText(this, "Esportes", Toast.LENGTH_SHORT).show()
-            R.id.nav_livros -> Toast.makeText(this, "Livros", Toast.LENGTH_SHORT).show()
-            R.id.nav_beleza -> Toast.makeText(this, "Beleza", Toast.LENGTH_SHORT).show()
+            R.id.nav_esportes -> openFragment(EsporteFragment())
+            R.id.nav_livros -> openFragment(LivrosFragment())
+            R.id.nav_beleza -> openFragment(BelezaFragment())
         }
         binding.drawerLayout.closeDrawer(GravityCompat.START)
         return true
@@ -85,5 +85,6 @@ class MainActivity : AppCompatActivity(), NavigationView.OnNavigationItemSelecte
         val fragmentTransaction = fragmentManager.beginTransaction()
         fragmentTransaction.replace(R.id.fragment_container, fragment)
         fragmentTransaction.commit()
+        
     }
 }
